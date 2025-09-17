@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+👨‍💻  About Me :I an Nikee Patel,a Front-end Devloper.
+
 <!--
 **Nikeepatel2410/Nikeepatel2410** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
